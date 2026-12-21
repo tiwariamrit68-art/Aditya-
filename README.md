@@ -137,6 +137,7 @@
 | [1927-sum-game](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1980-find-unique-binary-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2409-count-days-spent-together](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -336,6 +337,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1872-stone-game-viii) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
