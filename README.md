@@ -297,6 +297,7 @@
 | [0069-sqrtx](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0089-gray-code) |
 | [0264-ugly-number-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0877-stone-game) |
@@ -595,4 +596,8 @@
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1071-greatest-common-divisor-of-strings) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
