@@ -44,6 +44,7 @@
 | [0198-house-robber](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0198-house-robber) |
 | [0284-peeking-iterator](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0284-peeking-iterator) |
 | [0486-predict-the-winner](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0486-predict-the-winner) |
+| [0605-can-place-flowers](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0605-can-place-flowers) |
 | [0835-image-overlap](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1140-stone-game-ii) |
@@ -203,6 +204,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0044-wildcard-matching) |
+| [0605-can-place-flowers](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0678-valid-parenthesis-string) |
 | [1386-cinema-seat-allocation](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
