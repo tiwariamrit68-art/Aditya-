@@ -261,6 +261,7 @@
 | [0110-balanced-binary-tree](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3310-remove-methods-from-project) |
@@ -289,6 +290,7 @@
 | [0100-same-tree](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0100-same-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0199-binary-tree-right-side-view) |
 | [0301-remove-invalid-parentheses](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -302,6 +304,7 @@
 | [0264-ugly-number-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -473,6 +476,7 @@
 | ------- |
 | [0089-gray-code](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
