@@ -91,6 +91,7 @@
 | [3731-find-missing-elements](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -181,6 +182,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
@@ -395,6 +397,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3842-toggle-light-bulbs) |
 ## Game Theory
 |  |
 | ------- |
@@ -453,6 +456,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3498-reverse-degree-of-a-string) |
 | [3614-process-string-with-special-operations-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3614-process-string-with-special-operations-ii) |
+| [3842-toggle-light-bulbs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3842-toggle-light-bulbs) |
 ## Newton's Method
 |  |
 | ------- |
