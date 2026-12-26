@@ -42,6 +42,7 @@
 | [0088-merge-sorted-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0198-house-robber) |
+| [0238-product-of-array-except-self](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0238-product-of-array-except-self) |
 | [0284-peeking-iterator](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0284-peeking-iterator) |
 | [0486-predict-the-winner](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0486-predict-the-winner) |
 | [0605-can-place-flowers](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0605-can-place-flowers) |
@@ -519,6 +520,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0238-product-of-array-except-self) |
 | [1140-stone-game-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
