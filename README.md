@@ -122,6 +122,7 @@
 | [0097-interleaving-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0678-valid-parenthesis-string) |
@@ -417,6 +418,7 @@
 | [0088-merge-sorted-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0143-reorder-list) |
+| [0151-reverse-words-in-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
