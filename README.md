@@ -165,6 +165,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3614-process-string-with-special-operations-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3894-traffic-signal-color](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -334,6 +335,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -460,6 +462,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3498-reverse-degree-of-a-string) |
 | [3614-process-string-with-special-operations-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3614-process-string-with-special-operations-ii) |
 | [3842-toggle-light-bulbs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
