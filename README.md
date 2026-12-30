@@ -130,6 +130,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0856-score-of-parentheses) |
@@ -354,6 +355,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0264-ugly-number-ii) |
+| [0392-is-subsequence](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0877-stone-game) |
@@ -431,6 +433,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
