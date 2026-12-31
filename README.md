@@ -59,6 +59,7 @@
 | [1563-stone-game-v](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1563-stone-game-v) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1872-stone-game-viii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -181,6 +182,7 @@
 | [0018-4sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0088-merge-sorted-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -396,6 +398,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -439,6 +442,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0443-string-compression) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/tiwariamrit68-art/Aditya-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
