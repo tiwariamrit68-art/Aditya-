@@ -496,6 +496,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/tiwariamrit68-art/Aditya-/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/tiwariamrit68-art/Aditya-/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
