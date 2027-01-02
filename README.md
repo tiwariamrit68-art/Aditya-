@@ -32,6 +32,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0035-search-insert-position) |
@@ -221,6 +222,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0044-wildcard-matching) |
 | [0334-increasing-triplet-subsequence](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0605-can-place-flowers) |
@@ -434,6 +436,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/tiwariamrit68-art/Aditya-/tree/master/0088-merge-sorted-array) |
